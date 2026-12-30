@@ -6,7 +6,7 @@ project:
 website:
   title: "Bare Table"
   description: "Five games with familiar pieces and a guide to designing your own."
-  site-url: https://zeruhur.icu/bare_table/
+  site-url: https://loreseed.zotiquestgames.com/bare_table/
   image: assets/bare-table-social.jpg
   open-graph:
     image-alt: "Bare Table. Games with pieces you already own. An ace of diamonds, a pawn and a die."
