@@ -43,7 +43,7 @@ jobs:
             const html = fs.readFileSync(file, 'utf8');
             const alt = 'Bare Table. Games with pieces you already own. An ace of diamonds, a pawn and a die.';
             const tags = {
-              'og:url': 'https://zeruhur.icu/bare_table/' + (page === 'index.html' ? '' : page),
+              'og:url': 'https://loreseed.zotiquestgames.com/bare_table/' + (page === 'index.html' ? '' : page),
               'og:type': page === 'index.html' ? 'website' : 'article',
               'og:image:type': 'image/jpeg',
               'og:image:alt': alt,
@@ -63,7 +63,7 @@ jobs:
             for key in og:title og:description og:url og:image twitter:card twitter:image; do
               grep -Fq "\"$key\"" "$page"
             done
-            grep -Fq 'https://zeruhur.icu/bare_table/assets/bare-table-social.jpg' "$page"
+            grep -Fq 'https://loreseed.zotiquestgames.com/bare_table/assets/bare-table-social.jpg' "$page"
           done
       - uses: actions/upload-pages-artifact@v4
         with:
@@ -73,7 +73,7 @@ jobs:
 
       - name: Verify published social card
         run: |
-          base='https://zeruhur.icu/bare_table'
+          base='https://loreseed.zotiquestgames.com/bare_table'
           for attempt in {1..10}; do
             if curl -fsSL --max-time 15 "$base/?check=$GITHUB_SHA-$attempt" -o /tmp/home.html &&
                grep -Fq "$base/assets/bare-table-social.jpg" /tmp/home.html &&
